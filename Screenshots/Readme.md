@@ -5,9 +5,9 @@
 
 ### Modern Weather Forecast Application
 
-A modern and user-friendly weather application built with
-Flutter, Dart and SQLite. Get real-time weather updates,
-explore seven-day forecasts and save weather records offline.
+A modern, lightweight and user-friendly weather application
+built with Flutter, Dart and SQLite. Explore live weather
+conditions, seven-day forecasts and offline weather history.
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
@@ -22,19 +22,23 @@ explore seven-day forecasts and save weather records offline.
 
 | Home Page | Search Your City | Offline History |
 |:---:|:---:|:---:|
-| <img src="./Screenshots/Home_Page.jpeg" width="250"> | <img src="./Screenshots/Search_Your_City.jpeg" width="250"> | <img src="./Screenshots/Save_Offline.jpeg" width="250"> |
+| <img src="./Home_Page.jpeg" width="250" alt="Home Page"> | <img src="./Search_Your_City.jpeg" width="250" alt="City Search"> | <img src="./Save_Offline.jpeg" width="250" alt="Offline History"> |
 
 ---
 
 ## 📖 About the Project
 
-Skyline Weather is a Flutter-based mobile application that
-provides real-time weather information through a clean,
-modern and responsive user interface.
+Skyline Weather is a Flutter-based mobile application
+designed to provide real-time weather information through
+a modern, clean and responsive user interface.
 
 The application integrates the Open-Meteo API to retrieve
-live weather information and uses SQLite to store saved
-weather records locally for offline access.
+live weather information and uses SQLite to store weather
+records locally for offline access.
+
+This project demonstrates mobile application development,
+REST API integration, local database management and
+automated software testing.
 
 ## ✨ Key Features
 
@@ -48,10 +52,12 @@ weather records locally for offline access.
 - Modern dark-themed interface
 - Responsive application design
 - SQLite local database
-- Offline saved weather history
+- Offline weather history
 - CRUD database operations
-- Input validation and error handling
-- Automated testing
+- Input validation
+- Loading indicators
+- API error handling
+- Automated test cases
 
 ## 🛠️ Technology Stack
 
@@ -68,8 +74,10 @@ weather records locally for offline access.
 
 ## 🗄️ SQLite Database
 
-The application uses SQLite to manage weather records
-locally through CRUD operations.
+Skyline Weather uses SQLite to store and manage saved
+weather records directly on the user's device.
+
+### CRUD Operations
 
 | Operation | Functionality |
 |---|---|
@@ -78,7 +86,7 @@ locally through CRUD operations.
 | Update | Modify existing records |
 | Delete | Remove saved weather records |
 
-Previously saved weather records remain accessible
+Previously saved weather information remains accessible
 without an internet connection.
 
 ## 📂 Project Structure
@@ -97,7 +105,8 @@ skyline-weather/
 ├── Screenshots/
 │   ├── Home_Page.jpeg
 │   ├── Search_Your_City.jpeg
-│   └── Save_Offline.jpeg
+│   ├── Save_Offline.jpeg
+│   └── Readme.md
 │
 ├── test/
 │   ├── database_test.dart
@@ -111,6 +120,33 @@ skyline-weather/
 └── README.md
 ```
 
+## 📄 Source Code Overview
+
+| File | Description |
+|---|---|
+| main.dart | Main application and weather dashboard |
+| database_helper.dart | SQLite database operations |
+| history_screen.dart | Saved weather history interface |
+| weather_service.dart | Weather API integration |
+| database_test.dart | Database operation tests |
+| weather_test.dart | Weather functionality tests |
+| widget_test.dart | User interface tests |
+
+## 🔄 Application Workflow
+
+```mermaid
+flowchart TD
+    A[Launch Application] --> B[Search City]
+    B --> C[Open-Meteo API]
+    C --> D[Fetch Weather Data]
+    D --> E[Display Weather Dashboard]
+    E --> F[Seven-Day Forecast]
+    E --> G[Save Weather Record]
+    G --> H[SQLite Database]
+    H --> I[Offline Weather History]
+    I --> J[Manage Saved Records]
+```
+
 ## ⚙️ Getting Started
 
 ### Prerequisites
@@ -120,25 +156,25 @@ skyline-weather/
 - Android emulator or physical Android device
 - Internet connection for live weather updates
 
-### 1. Clone the Repository
+### Step 1: Clone the Repository
 
 ```bash
 git clone https://github.com/faizanrki/skyline-weather.git
 ```
 
-### 2. Navigate to the Project
+### Step 2: Navigate to the Project
 
 ```bash
 cd skyline-weather
 ```
 
-### 3. Install Dependencies
+### Step 3: Install Dependencies
 
 ```bash
 flutter pub get
 ```
 
-### 4. Run the Application
+### Step 4: Run the Application
 
 ```bash
 flutter run
@@ -146,17 +182,16 @@ flutter run
 
 ## 🧪 Application Testing
 
-The project includes automated unit tests, widget tests
-and database tests.
+The project includes automated unit, widget and database
+tests to evaluate application functionality.
 
-### Test Coverage
-
-- Weather API response parsing
-- Weather condition mapping
-- City search validation
-- API error handling
-- User interface rendering
-- SQLite CRUD operations
+| Test Category | Description |
+|---|---|
+| Unit Testing | Weather data and API response parsing |
+| Widget Testing | User interface components |
+| Database Testing | SQLite CRUD operations |
+| Input Validation | Empty and invalid city inputs |
+| Error Handling | API and network error scenarios |
 
 ### Run Static Code Analysis
 
@@ -170,57 +205,59 @@ flutter analyze
 flutter test
 ```
 
-## 🌐 API Integration
+## 🌐 Weather API Integration
 
-Skyline Weather uses the Open-Meteo API to retrieve
-weather information.
+Weather information is provided by the Open-Meteo API.
 
 | API Information | Details |
 |---|---|
 | Provider | Open-Meteo |
 | API Key | Not required for the free public API |
 | Response Format | JSON |
+| Weather Forecast | Seven days |
 | Website | https://open-meteo.com/ |
 
-## 🔄 Application Workflow
+## 🎯 Project Objectives
 
-```mermaid
-flowchart TD
-    A[Launch Application] --> B[Search City]
-    B --> C[Fetch Weather Data]
-    C --> D[Display Weather Dashboard]
-    D --> E[Save Weather Record]
-    E --> F[SQLite Database]
-    F --> G[View Offline History]
-    G --> H[Manage Saved Records]
-```
+- Understand Flutter mobile application development.
+- Learn Dart programming fundamentals.
+- Implement REST API integration.
+- Perform SQLite database operations.
+- Develop modern and responsive user interfaces.
+- Understand automated software testing.
+- Provide offline access to saved information.
 
 ## 🚀 Future Improvements
 
-- Automatic location detection
+- Automatic GPS location detection
 - Hourly weather forecasts
 - Weather alerts and notifications
 - Favorite cities
 - Light and dark theme switching
 - Celsius and Fahrenheit conversion
-- Weather widgets
+- Interactive weather maps
+- Home screen weather widgets
 
 ## 👨‍💻 Developer
 
-**Faizan RKI**
+<div align="center">
+
+### Faizan RKI
 
 Software Engineering Student
 
 [![GitHub](https://img.shields.io/badge/GitHub-FaizanRKI-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faizanrki)
 
+</div>
+
 ---
 
 <div align="center">
 
-### Skyline Weather
+### ☁️ Skyline Weather
 
 Built with Flutter, Dart and SQLite.
 
-⭐ Star this repository if you find this project useful.
+⭐ If you find this project useful, consider starring the repository.
 
 </div>
