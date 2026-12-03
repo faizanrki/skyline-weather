@@ -20,44 +20,44 @@ explore seven-day forecasts and save weather records offline.
 
 ## 📱 Application Screenshots
 
-<div align="center">
-
 | Home Page | Search Your City | Offline History |
 |:---:|:---:|:---:|
-| <img src="README/screenshots/Home_Page.jpeg" width="250"> | <img src="README/screenshots/Search_Your_City.jpeg" width="250"> | <img src="README/screenshots/Save_Offline.jpeg" width="250"> |
+| <img src="./Screenshots/Home_Page.jpeg" width="250"> | <img src="./Screenshots/Search_Your_City.jpeg" width="250"> | <img src="./Screenshots/Save_Offline.jpeg" width="250"> |
 
-</div>
+---
 
 ## 📖 About the Project
 
-Skyline Weather is a Flutter-based mobile application
-that provides real-time weather information through
-a clean, modern and responsive interface.
+Skyline Weather is a Flutter-based mobile application that
+provides real-time weather information through a clean,
+modern and responsive user interface.
 
 The application integrates the Open-Meteo API to retrieve
-weather information and uses SQLite to store saved weather
-records for offline access.
+live weather information and uses SQLite to store saved
+weather records locally for offline access.
 
 ## ✨ Key Features
 
-- Live weather updates
+- Real-time weather updates
 - Worldwide city search
 - Seven-day weather forecast
-- Current and feels-like temperature
-- Humidity and wind speed information
+- Current temperature
+- Feels-like temperature
+- Humidity and wind speed
 - Dynamic weather icons
-- Modern dark-themed user interface
+- Modern dark-themed interface
+- Responsive application design
 - SQLite local database
-- Offline weather history
+- Offline saved weather history
 - CRUD database operations
 - Input validation and error handling
-- Automated test cases
+- Automated testing
 
 ## 🛠️ Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Flutter | Mobile application framework |
+| Flutter | Mobile application development |
 | Dart | Programming language |
 | SQLite | Local database storage |
 | sqflite | Database integration |
@@ -68,18 +68,18 @@ records for offline access.
 
 ## 🗄️ SQLite Database
 
-The application uses SQLite to store and manage weather
-records locally.
+The application uses SQLite to manage weather records
+locally through CRUD operations.
 
 | Operation | Functionality |
 |---|---|
 | Create | Save new weather records |
-| Read | Display saved weather history |
+| Read | Retrieve saved weather records |
 | Update | Modify existing records |
-| Delete | Remove saved records |
+| Delete | Remove saved weather records |
 
-Previously saved weather records can be accessed without
-an internet connection.
+Previously saved weather records remain accessible
+without an internet connection.
 
 ## 📂 Project Structure
 
@@ -87,23 +87,25 @@ an internet connection.
 skyline-weather/
 │
 ├── android/
+│
 ├── lib/
 │   ├── main.dart
 │   ├── database_helper.dart
 │   ├── history_screen.dart
 │   └── weather_service.dart
 │
+├── Screenshots/
+│   ├── Home_Page.jpeg
+│   ├── Search_Your_City.jpeg
+│   └── Save_Offline.jpeg
+│
 ├── test/
 │   ├── database_test.dart
 │   ├── weather_test.dart
 │   └── widget_test.dart
 │
-├── README/
-│   └── screenshots/
-│       ├── Home_Page.jpeg
-│       ├── Search_Your_City.jpeg
-│       └── Save_Offline.jpeg
-│
+├── .gitignore
+├── analysis_options.yaml
 ├── pubspec.yaml
 ├── pubspec.lock
 └── README.md
@@ -118,51 +120,51 @@ skyline-weather/
 - Android emulator or physical Android device
 - Internet connection for live weather updates
 
-### Installation
-
-Clone the repository:
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/faizanrki/skyline-weather.git
 ```
 
-Navigate to the project directory:
+### 2. Navigate to the Project
 
 ```bash
 cd skyline-weather
 ```
 
-Install dependencies:
+### 3. Install Dependencies
 
 ```bash
 flutter pub get
 ```
 
-Run the application:
+### 4. Run the Application
 
 ```bash
 flutter run
 ```
 
-## 🧪 Testing
+## 🧪 Application Testing
 
-The project includes unit tests, widget tests and
-database tests covering:
+The project includes automated unit tests, widget tests
+and database tests.
 
-- API response parsing
+### Test Coverage
+
+- Weather API response parsing
 - Weather condition mapping
 - City search validation
-- Error handling
+- API error handling
 - User interface rendering
-- SQLite database operations
+- SQLite CRUD operations
 
-Run static analysis:
+### Run Static Code Analysis
 
 ```bash
 flutter analyze
 ```
 
-Run automated tests:
+### Run Automated Tests
 
 ```bash
 flutter test
@@ -170,20 +172,38 @@ flutter test
 
 ## 🌐 API Integration
 
-Weather data is provided by the Open-Meteo API.
+Skyline Weather uses the Open-Meteo API to retrieve
+weather information.
 
-- Website: https://open-meteo.com/
-- API Key: Not required for the free public API
-- Response Format: JSON
+| API Information | Details |
+|---|---|
+| Provider | Open-Meteo |
+| API Key | Not required for the free public API |
+| Response Format | JSON |
+| Website | https://open-meteo.com/ |
+
+## 🔄 Application Workflow
+
+```mermaid
+flowchart TD
+    A[Launch Application] --> B[Search City]
+    B --> C[Fetch Weather Data]
+    C --> D[Display Weather Dashboard]
+    D --> E[Save Weather Record]
+    E --> F[SQLite Database]
+    F --> G[View Offline History]
+    G --> H[Manage Saved Records]
+```
 
 ## 🚀 Future Improvements
 
 - Automatic location detection
 - Hourly weather forecasts
-- Weather notifications
+- Weather alerts and notifications
 - Favorite cities
 - Light and dark theme switching
 - Celsius and Fahrenheit conversion
+- Weather widgets
 
 ## 👨‍💻 Developer
 
@@ -191,16 +211,16 @@ Weather data is provided by the Open-Meteo API.
 
 Software Engineering Student
 
-[![GitHub](https://img.shields.io/badge/GitHub-FaizanRKI-181717?style=for-the-badge&logo=github)](https://github.com/faizanrki)
+[![GitHub](https://img.shields.io/badge/GitHub-FaizanRKI-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faizanrki)
 
 ---
 
 <div align="center">
 
-**Skyline Weather**
+### Skyline Weather
 
 Built with Flutter, Dart and SQLite.
 
-⭐ If you like this project, consider starring the repository.
+⭐ Star this repository if you find this project useful.
 
 </div>
